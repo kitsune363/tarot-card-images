@@ -1,0 +1,153 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: #252318;
+  background: #f6f3ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: #554018;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: #805921;
+}
+
+a:focus-visible {
+  outline: 2px solid #805921;
+  outline-offset: 4px;
+}
+
+.container {
+  width: min(100% - 2rem, 72rem);
+  margin-inline: auto;
+}
+
+.site-header {
+  padding-block: clamp(1.75rem, 5vw, 3rem) 1.25rem;
+  border-bottom: 1px solid #d9cfbb;
+  background: #ede5d4;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(1.65rem, 5vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.site-header p {
+  margin-block: 0.75rem 0;
+}
+
+.section-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.section-links a {
+  display: block;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #cbbd9f;
+  border-radius: 0.4rem;
+  background: #fffcf6;
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.section-links a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding-block: 1.75rem 3rem;
+}
+
+.arcana + .arcana {
+  margin-block-start: 2.5rem;
+}
+
+.suit + .suit {
+  margin-block-start: 1.75rem;
+}
+
+.section-title {
+  margin-block: 0 0.75rem;
+}
+
+.arcana > .section-title {
+  padding-block-end: 0.4rem;
+  border-bottom: 1px solid #d9cfbb;
+}
+
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid #ded6c6;
+  border-radius: 0.5rem;
+  background: #fffcf6;
+}
+
+.card-name {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.card-name span,
+.card-id {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: #5f5645;
+}
+
+.card-id {
+  margin-block-start: 0.2rem;
+}
+
+.orientations {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  width: min(100%, 17rem);
+  margin: auto auto 0;
+  text-align: center;
+}
+
+.orientations a {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+}
+
+.orientations img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 230 / 384;
+  object-fit: contain;
+}

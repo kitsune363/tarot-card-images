@@ -1,0 +1,840 @@
+{
+  "cards": [
+    {
+      "card_id": "major_00",
+      "name": "The Fool",
+      "name_ja": "愚者",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_00.png",
+        "reversed": "images/reversed/major_00.png"
+      }
+    },
+    {
+      "card_id": "major_01",
+      "name": "The Magician",
+      "name_ja": "魔術師",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_01.png",
+        "reversed": "images/reversed/major_01.png"
+      }
+    },
+    {
+      "card_id": "major_02",
+      "name": "The High Priestess",
+      "name_ja": "女教皇",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_02.png",
+        "reversed": "images/reversed/major_02.png"
+      }
+    },
+    {
+      "card_id": "major_03",
+      "name": "The Empress",
+      "name_ja": "女帝",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_03.png",
+        "reversed": "images/reversed/major_03.png"
+      }
+    },
+    {
+      "card_id": "major_04",
+      "name": "The Emperor",
+      "name_ja": "皇帝",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_04.png",
+        "reversed": "images/reversed/major_04.png"
+      }
+    },
+    {
+      "card_id": "major_05",
+      "name": "The Hierophant",
+      "name_ja": "教皇",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_05.png",
+        "reversed": "images/reversed/major_05.png"
+      }
+    },
+    {
+      "card_id": "major_06",
+      "name": "The Lovers",
+      "name_ja": "恋人",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_06.png",
+        "reversed": "images/reversed/major_06.png"
+      }
+    },
+    {
+      "card_id": "major_07",
+      "name": "The Chariot",
+      "name_ja": "戦車",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_07.png",
+        "reversed": "images/reversed/major_07.png"
+      }
+    },
+    {
+      "card_id": "major_08",
+      "name": "Strength",
+      "name_ja": "力",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_08.png",
+        "reversed": "images/reversed/major_08.png"
+      }
+    },
+    {
+      "card_id": "major_09",
+      "name": "The Hermit",
+      "name_ja": "隠者",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_09.png",
+        "reversed": "images/reversed/major_09.png"
+      }
+    },
+    {
+      "card_id": "major_10",
+      "name": "Wheel of Fortune",
+      "name_ja": "運命の輪",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_10.png",
+        "reversed": "images/reversed/major_10.png"
+      }
+    },
+    {
+      "card_id": "major_11",
+      "name": "Justice",
+      "name_ja": "正義",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_11.png",
+        "reversed": "images/reversed/major_11.png"
+      }
+    },
+    {
+      "card_id": "major_12",
+      "name": "The Hanged Man",
+      "name_ja": "吊るされた男",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_12.png",
+        "reversed": "images/reversed/major_12.png"
+      }
+    },
+    {
+      "card_id": "major_13",
+      "name": "Death",
+      "name_ja": "死神",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_13.png",
+        "reversed": "images/reversed/major_13.png"
+      }
+    },
+    {
+      "card_id": "major_14",
+      "name": "Temperance",
+      "name_ja": "節制",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_14.png",
+        "reversed": "images/reversed/major_14.png"
+      }
+    },
+    {
+      "card_id": "major_15",
+      "name": "The Devil",
+      "name_ja": "悪魔",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_15.png",
+        "reversed": "images/reversed/major_15.png"
+      }
+    },
+    {
+      "card_id": "major_16",
+      "name": "The Tower",
+      "name_ja": "塔",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_16.png",
+        "reversed": "images/reversed/major_16.png"
+      }
+    },
+    {
+      "card_id": "major_17",
+      "name": "The Star",
+      "name_ja": "星",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_17.png",
+        "reversed": "images/reversed/major_17.png"
+      }
+    },
+    {
+      "card_id": "major_18",
+      "name": "The Moon",
+      "name_ja": "月",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_18.png",
+        "reversed": "images/reversed/major_18.png"
+      }
+    },
+    {
+      "card_id": "major_19",
+      "name": "The Sun",
+      "name_ja": "太陽",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_19.png",
+        "reversed": "images/reversed/major_19.png"
+      }
+    },
+    {
+      "card_id": "major_20",
+      "name": "Judgement",
+      "name_ja": "審判",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_20.png",
+        "reversed": "images/reversed/major_20.png"
+      }
+    },
+    {
+      "card_id": "major_21",
+      "name": "The World",
+      "name_ja": "世界",
+      "arcana": "major",
+      "images": {
+        "upright": "images/upright/major_21.png",
+        "reversed": "images/reversed/major_21.png"
+      }
+    },
+    {
+      "card_id": "wands_ace",
+      "name": "Ace of Wands",
+      "name_ja": "ワンドのエース",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_ace.png",
+        "reversed": "images/reversed/wands_ace.png"
+      }
+    },
+    {
+      "card_id": "wands_two",
+      "name": "Two of Wands",
+      "name_ja": "ワンドの2",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_two.png",
+        "reversed": "images/reversed/wands_two.png"
+      }
+    },
+    {
+      "card_id": "wands_three",
+      "name": "Three of Wands",
+      "name_ja": "ワンドの3",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_three.png",
+        "reversed": "images/reversed/wands_three.png"
+      }
+    },
+    {
+      "card_id": "wands_four",
+      "name": "Four of Wands",
+      "name_ja": "ワンドの4",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_four.png",
+        "reversed": "images/reversed/wands_four.png"
+      }
+    },
+    {
+      "card_id": "wands_five",
+      "name": "Five of Wands",
+      "name_ja": "ワンドの5",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_five.png",
+        "reversed": "images/reversed/wands_five.png"
+      }
+    },
+    {
+      "card_id": "wands_six",
+      "name": "Six of Wands",
+      "name_ja": "ワンドの6",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_six.png",
+        "reversed": "images/reversed/wands_six.png"
+      }
+    },
+    {
+      "card_id": "wands_seven",
+      "name": "Seven of Wands",
+      "name_ja": "ワンドの7",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_seven.png",
+        "reversed": "images/reversed/wands_seven.png"
+      }
+    },
+    {
+      "card_id": "wands_eight",
+      "name": "Eight of Wands",
+      "name_ja": "ワンドの8",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_eight.png",
+        "reversed": "images/reversed/wands_eight.png"
+      }
+    },
+    {
+      "card_id": "wands_nine",
+      "name": "Nine of Wands",
+      "name_ja": "ワンドの9",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_nine.png",
+        "reversed": "images/reversed/wands_nine.png"
+      }
+    },
+    {
+      "card_id": "wands_ten",
+      "name": "Ten of Wands",
+      "name_ja": "ワンドの10",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_ten.png",
+        "reversed": "images/reversed/wands_ten.png"
+      }
+    },
+    {
+      "card_id": "wands_page",
+      "name": "Page of Wands",
+      "name_ja": "ワンドのペイジ",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_page.png",
+        "reversed": "images/reversed/wands_page.png"
+      }
+    },
+    {
+      "card_id": "wands_knight",
+      "name": "Knight of Wands",
+      "name_ja": "ワンドのナイト",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_knight.png",
+        "reversed": "images/reversed/wands_knight.png"
+      }
+    },
+    {
+      "card_id": "wands_queen",
+      "name": "Queen of Wands",
+      "name_ja": "ワンドのクイーン",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_queen.png",
+        "reversed": "images/reversed/wands_queen.png"
+      }
+    },
+    {
+      "card_id": "wands_king",
+      "name": "King of Wands",
+      "name_ja": "ワンドのキング",
+      "arcana": "minor",
+      "suit": "wands",
+      "images": {
+        "upright": "images/upright/wands_king.png",
+        "reversed": "images/reversed/wands_king.png"
+      }
+    },
+    {
+      "card_id": "cups_ace",
+      "name": "Ace of Cups",
+      "name_ja": "カップのエース",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_ace.png",
+        "reversed": "images/reversed/cups_ace.png"
+      }
+    },
+    {
+      "card_id": "cups_two",
+      "name": "Two of Cups",
+      "name_ja": "カップの2",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_two.png",
+        "reversed": "images/reversed/cups_two.png"
+      }
+    },
+    {
+      "card_id": "cups_three",
+      "name": "Three of Cups",
+      "name_ja": "カップの3",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_three.png",
+        "reversed": "images/reversed/cups_three.png"
+      }
+    },
+    {
+      "card_id": "cups_four",
+      "name": "Four of Cups",
+      "name_ja": "カップの4",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_four.png",
+        "reversed": "images/reversed/cups_four.png"
+      }
+    },
+    {
+      "card_id": "cups_five",
+      "name": "Five of Cups",
+      "name_ja": "カップの5",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_five.png",
+        "reversed": "images/reversed/cups_five.png"
+      }
+    },
+    {
+      "card_id": "cups_six",
+      "name": "Six of Cups",
+      "name_ja": "カップの6",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_six.png",
+        "reversed": "images/reversed/cups_six.png"
+      }
+    },
+    {
+      "card_id": "cups_seven",
+      "name": "Seven of Cups",
+      "name_ja": "カップの7",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_seven.png",
+        "reversed": "images/reversed/cups_seven.png"
+      }
+    },
+    {
+      "card_id": "cups_eight",
+      "name": "Eight of Cups",
+      "name_ja": "カップの8",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_eight.png",
+        "reversed": "images/reversed/cups_eight.png"
+      }
+    },
+    {
+      "card_id": "cups_nine",
+      "name": "Nine of Cups",
+      "name_ja": "カップの9",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_nine.png",
+        "reversed": "images/reversed/cups_nine.png"
+      }
+    },
+    {
+      "card_id": "cups_ten",
+      "name": "Ten of Cups",
+      "name_ja": "カップの10",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_ten.png",
+        "reversed": "images/reversed/cups_ten.png"
+      }
+    },
+    {
+      "card_id": "cups_page",
+      "name": "Page of Cups",
+      "name_ja": "カップのペイジ",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_page.png",
+        "reversed": "images/reversed/cups_page.png"
+      }
+    },
+    {
+      "card_id": "cups_knight",
+      "name": "Knight of Cups",
+      "name_ja": "カップのナイト",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_knight.png",
+        "reversed": "images/reversed/cups_knight.png"
+      }
+    },
+    {
+      "card_id": "cups_queen",
+      "name": "Queen of Cups",
+      "name_ja": "カップのクイーン",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_queen.png",
+        "reversed": "images/reversed/cups_queen.png"
+      }
+    },
+    {
+      "card_id": "cups_king",
+      "name": "King of Cups",
+      "name_ja": "カップのキング",
+      "arcana": "minor",
+      "suit": "cups",
+      "images": {
+        "upright": "images/upright/cups_king.png",
+        "reversed": "images/reversed/cups_king.png"
+      }
+    },
+    {
+      "card_id": "swords_ace",
+      "name": "Ace of Swords",
+      "name_ja": "ソードのエース",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_ace.png",
+        "reversed": "images/reversed/swords_ace.png"
+      }
+    },
+    {
+      "card_id": "swords_two",
+      "name": "Two of Swords",
+      "name_ja": "ソードの2",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_two.png",
+        "reversed": "images/reversed/swords_two.png"
+      }
+    },
+    {
+      "card_id": "swords_three",
+      "name": "Three of Swords",
+      "name_ja": "ソードの3",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_three.png",
+        "reversed": "images/reversed/swords_three.png"
+      }
+    },
+    {
+      "card_id": "swords_four",
+      "name": "Four of Swords",
+      "name_ja": "ソードの4",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_four.png",
+        "reversed": "images/reversed/swords_four.png"
+      }
+    },
+    {
+      "card_id": "swords_five",
+      "name": "Five of Swords",
+      "name_ja": "ソードの5",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_five.png",
+        "reversed": "images/reversed/swords_five.png"
+      }
+    },
+    {
+      "card_id": "swords_six",
+      "name": "Six of Swords",
+      "name_ja": "ソードの6",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_six.png",
+        "reversed": "images/reversed/swords_six.png"
+      }
+    },
+    {
+      "card_id": "swords_seven",
+      "name": "Seven of Swords",
+      "name_ja": "ソードの7",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_seven.png",
+        "reversed": "images/reversed/swords_seven.png"
+      }
+    },
+    {
+      "card_id": "swords_eight",
+      "name": "Eight of Swords",
+      "name_ja": "ソードの8",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_eight.png",
+        "reversed": "images/reversed/swords_eight.png"
+      }
+    },
+    {
+      "card_id": "swords_nine",
+      "name": "Nine of Swords",
+      "name_ja": "ソードの9",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_nine.png",
+        "reversed": "images/reversed/swords_nine.png"
+      }
+    },
+    {
+      "card_id": "swords_ten",
+      "name": "Ten of Swords",
+      "name_ja": "ソードの10",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_ten.png",
+        "reversed": "images/reversed/swords_ten.png"
+      }
+    },
+    {
+      "card_id": "swords_page",
+      "name": "Page of Swords",
+      "name_ja": "ソードのペイジ",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_page.png",
+        "reversed": "images/reversed/swords_page.png"
+      }
+    },
+    {
+      "card_id": "swords_knight",
+      "name": "Knight of Swords",
+      "name_ja": "ソードのナイト",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_knight.png",
+        "reversed": "images/reversed/swords_knight.png"
+      }
+    },
+    {
+      "card_id": "swords_queen",
+      "name": "Queen of Swords",
+      "name_ja": "ソードのクイーン",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_queen.png",
+        "reversed": "images/reversed/swords_queen.png"
+      }
+    },
+    {
+      "card_id": "swords_king",
+      "name": "King of Swords",
+      "name_ja": "ソードのキング",
+      "arcana": "minor",
+      "suit": "swords",
+      "images": {
+        "upright": "images/upright/swords_king.png",
+        "reversed": "images/reversed/swords_king.png"
+      }
+    },
+    {
+      "card_id": "pentacles_ace",
+      "name": "Ace of Pentacles",
+      "name_ja": "ペンタクルのエース",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_ace.png",
+        "reversed": "images/reversed/pentacles_ace.png"
+      }
+    },
+    {
+      "card_id": "pentacles_two",
+      "name": "Two of Pentacles",
+      "name_ja": "ペンタクルの2",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_two.png",
+        "reversed": "images/reversed/pentacles_two.png"
+      }
+    },
+    {
+      "card_id": "pentacles_three",
+      "name": "Three of Pentacles",
+      "name_ja": "ペンタクルの3",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_three.png",
+        "reversed": "images/reversed/pentacles_three.png"
+      }
+    },
+    {
+      "card_id": "pentacles_four",
+      "name": "Four of Pentacles",
+      "name_ja": "ペンタクルの4",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_four.png",
+        "reversed": "images/reversed/pentacles_four.png"
+      }
+    },
+    {
+      "card_id": "pentacles_five",
+      "name": "Five of Pentacles",
+      "name_ja": "ペンタクルの5",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_five.png",
+        "reversed": "images/reversed/pentacles_five.png"
+      }
+    },
+    {
+      "card_id": "pentacles_six",
+      "name": "Six of Pentacles",
+      "name_ja": "ペンタクルの6",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_six.png",
+        "reversed": "images/reversed/pentacles_six.png"
+      }
+    },
+    {
+      "card_id": "pentacles_seven",
+      "name": "Seven of Pentacles",
+      "name_ja": "ペンタクルの7",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_seven.png",
+        "reversed": "images/reversed/pentacles_seven.png"
+      }
+    },
+    {
+      "card_id": "pentacles_eight",
+      "name": "Eight of Pentacles",
+      "name_ja": "ペンタクルの8",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_eight.png",
+        "reversed": "images/reversed/pentacles_eight.png"
+      }
+    },
+    {
+      "card_id": "pentacles_nine",
+      "name": "Nine of Pentacles",
+      "name_ja": "ペンタクルの9",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_nine.png",
+        "reversed": "images/reversed/pentacles_nine.png"
+      }
+    },
+    {
+      "card_id": "pentacles_ten",
+      "name": "Ten of Pentacles",
+      "name_ja": "ペンタクルの10",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_ten.png",
+        "reversed": "images/reversed/pentacles_ten.png"
+      }
+    },
+    {
+      "card_id": "pentacles_page",
+      "name": "Page of Pentacles",
+      "name_ja": "ペンタクルのペイジ",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_page.png",
+        "reversed": "images/reversed/pentacles_page.png"
+      }
+    },
+    {
+      "card_id": "pentacles_knight",
+      "name": "Knight of Pentacles",
+      "name_ja": "ペンタクルのナイト",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_knight.png",
+        "reversed": "images/reversed/pentacles_knight.png"
+      }
+    },
+    {
+      "card_id": "pentacles_queen",
+      "name": "Queen of Pentacles",
+      "name_ja": "ペンタクルのクイーン",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_queen.png",
+        "reversed": "images/reversed/pentacles_queen.png"
+      }
+    },
+    {
+      "card_id": "pentacles_king",
+      "name": "King of Pentacles",
+      "name_ja": "ペンタクルのキング",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "images": {
+        "upright": "images/upright/pentacles_king.png",
+        "reversed": "images/reversed/pentacles_king.png"
+      }
+    }
+  ]
+}
